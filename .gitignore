@@ -1,0 +1,25 @@
+# Environment variables (never upload API keys)
+.env
+*.env
+
+# ChromaDB local database
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
